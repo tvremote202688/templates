@@ -19,7 +19,7 @@ jobs:
     - name: Build with Buildozer
       run: |
         export BUILDOZER_WARN_ON_ROOT=0
-        buildozer -v android debug
+        yes | buildozer -v android debug
 
     - name: Upload APK
       uses: actions/upload-artifact@v4
